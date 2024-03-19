@@ -9,10 +9,13 @@ Summary of findings and conclusions
 * [Introduction](##introduction)
 * [Project Requirements](##Project-Requirements)
 * [Methodology](##Methodology)
-* [Methodology](##Methodology)
-* [Methodology](##Methodology)
-* [Methodology](##Methodology)
-System Design
+* [System Design](##System-Design)
+* [Implementation](##Implementation)
+* [Testing and Evaluation](##Testing and Evaluation)
+* [Results](##Results)
+* [Conclusion](##Conclusion)
+* [Contributions](##Contributions)
+* [Appendices](##Appendices)
 
 ## Introduction
 Background information on map navigation and virtual gestures
@@ -39,28 +42,27 @@ Architectural overview (include diagrams or flowcharts)
 Description of the gesture recognition system
 Details on map navigation integration
 User interface design and interaction flow
-6. Implementation
+## Implementation
 Explanation of the coding process and decision-making
 Highlights of key code segments and their functionality
 Discussion on how the system meets the project requirements
-7. Testing and Evaluation
+## Testing and Evaluation
 Testing methodology and environments
 User testing scenarios and outcomes
 Evaluation against project criteria (usability, performance, etc.)
 Feedback summary and improvements made
-8. Results
+## Results
 Presentation of the system's capabilities and performance
 Discussion on how the project objectives were achieved
 Any limitations and areas for future work
-9. Conclusion
+## Conclusion
 Recap of the project goals and outcomes
 Reflections on the project experience and learnings
 Potential impact and applications of the project
-10. Contributions
+## Contributions
 Detailed breakdown of team members' roles and contributions
 Reflections from each team member on their experience
-Appendices
+## Appendices
 Additional materials (e.g., code listings, detailed test results, user feedback forms)
 References
 List of all references cited in the report, following a consistent citation style
-This structure is intended to guide the development of a comprehensive report that not only details the technical aspects of your project but also reflects on the team's collaborative efforts and learnings throughout the project's lifecycle. Ensure that each section is clearly written, logically organized, and directly addresses the project's requirements and objectives.
