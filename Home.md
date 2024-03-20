@@ -1,10 +1,8 @@
 # Computer Vision Map Navigator
-### By Miranda Drummond, Maud Helen Hovland and Samuel Ostweg
+**By Miranda Drummond, Maud Helen Hovland and Samuel Ostweg**
 
-## Abstract
-Brief overview of the project
-Key objectives and outcomes
-Summary of findings and conclusions
+### Abstract
+The Computer Vision Map Navigator enables real-time map navigation using simple hand gestures. It is designed to work seamlessly with just a single RGB camera, making it accessible and easy to use. The system supports both the MediaPipe model and a custom Keras model for gesture recognition, offering robustness and flexibility in different scenarios.
 
 * [Introduction](##introduction)
 * [Project Requirements](##Project-Requirements)
@@ -22,11 +20,8 @@ Background information on map navigation and virtual gestures
 Purpose and significance of the project
 Project objectives and expected outcomes
 ## Project Requirements
-Detailed explanation of the project requirements
-Single hand control for pan and zoom
-Real-time interaction
-Team structure and roles
-Evaluation criteria (use of a single RGB camera, open source tools, usability, general performance)
+* Control Mechanism: Insights into the single-hand control for pan and zoom and real-time interaction capabilities.
+* Evaluation Criteria: Criteria including use of a single RGB camera, application of open source tools, ease of use, and performance metrics.
 ## Methodology
 Description of the approach and technologies used
 Choice of RGB camera and rationale
